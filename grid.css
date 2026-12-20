@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nave{ text-align: center;
+    display: flex;
+    justify-content: space-between;
+   
+    padding: 24px 50px;
+   
+}
+.logo h1{
+    color: rgb(245, 220, 237);
+    font-size: 15px;
+    letter-spacing: 2px;
+
+}
+.nav1{
+    display: flex;
+    gap: 40px;
+    background-color: rgb(255, 127, 127);
+    width: 500px;
+}
+.nav1 a{
+    color:rgb(141, 98, 20);
+    text-decoration: none;
+    font-size: 30px;
+    transition: .8s;
+}
+.nav1 a:hover{
+    color: rgb(115, 190, 17);
+    border-bottom: 4px solid red;
+
+}
+.login{
+  
+    color: red(231, 226, 226);
+    padding: 12px 30px;
+    border:none;
+    border-radius: 8px;
+    font-size: 20px;
+    cursor: pointer;
+    text-align: right;
+}
+.login:hover{
+    background-color: aliceblue;
+}
+.content{
+    color: blueviolet;
+    text-align: center;
+    padding: 100px 25px;
+}
+.content h1{
+    color: rgba(35, 6, 129, 0.812);
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+.content p{
+    color: #12b620;
+    font-size: 23px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.content button{
+    background-color: purple;
+    cursor: pointer;
+    color: aliceblue;
+    padding: 20px 30px;
+    border: none;
+    border-radius: 8px;
+}
